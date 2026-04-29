@@ -1,1 +1,2 @@
 "Hello Git Project" 
+"This is new branch change" 
